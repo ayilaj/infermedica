@@ -1,0 +1,261 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+body{
+    background-color: #e6e6e6;
+    color: #003;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.logo{
+    color: black;
+}
+
+.logo svg{
+    width: 158px;
+    height: 32px;
+}
+
+.navlinks{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    gap: 18px;
+    list-style-type: none;
+}
+
+.navlinks a{
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: all 0.2s ease;
+}
+
+.navlinks a:hover {
+    color: #003;
+    border-bottom: 2px solid #0404b6;
+}
+
+.nav-btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.lang {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.lang svg {
+    width: 24px;
+    height: 24px;
+    stroke: #003;
+}
+
+.nav-btn a {
+    font-size: 16px;
+    background-color: #4673af;
+    color: white;
+    display: inline-block;
+    padding: 12px;
+    text-align: center;
+    font-weight: 500;
+    border-radius: 12px;
+}
+
+/* intro */
+.intro {
+    margin-top: 60px;
+}
+
+.container{
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 600;
+    color: #003;
+}
+
+.section-subtitle {
+    font-size: 22px;
+    word-spacing: 5px;
+    margin-top: 12px;
+}
+
+.blog-links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 45px 0;
+}
+
+.blog-links-left {
+    display: flex;
+    gap: 20px;
+}
+
+.blog-links a {
+    color: #003;
+    font-weight: 600;
+    background-color: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.blog-links a:hover{
+    color: blue;
+    opacity: 0.8;
+}
+
+.recent-blog {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 12px;
+    border: 1px solid white;
+    padding: 30px;
+    margin-top: 34px;
+    background-color: white;
+}
+
+.recent-blog img{
+    height: 100%;
+    width: 100%; 
+    border-radius: 20px;
+}
+
+.tag{
+    border: 1px solid lab(61.4% 0.16 1.83);
+    border-radius: 10px;
+    display: inline-block;
+    text-transform: uppercase;
+    padding: 4px 4px;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 50px;
+    gap: 40px;
+}
+
+.grid-container img {
+    width: 100%;
+    border-radius: 12px;
+}
+.second-container img{
+    border-radius: 12px;
+}
+.newsletter-box{
+    align-items: center;
+    display: flex;
+    max-width: 990px;
+    padding: 12px;
+    margin: 12px 5px 7px;
+    border: 5px solid white;
+    border-radius: 18px;
+    background-color: white;
+    margin-left: 340px;
+    margin-top: 20px;
+}
+.content{
+    justify-content: center;
+    display: flex;
+    max-width: 500px;
+    display: block;
+    margin-top: 10px;
+}
+.content h2{
+    align-items: center;
+}
+.content h3{
+    margin-bottom: 20px;
+}
+.content input{
+    margin-bottom: 10px;
+    width: 250px;
+    height: 25px;
+    align-items: center;
+}
+.nav-right{
+    width: 30%;
+}
+.nav-right img{
+    margin: 12px;
+    padding: 12px;
+    height: auto;
+    margin: 0 auto 56px;
+    max-width: 300px;
+    width: 300px;
+    height: 300px;
+    margin-left: 20px;
+}
+.newsletter-box button{
+    font-size: 18px;
+    background-color: blue;
+    width: 300px;
+    height: 50px;
+    border-radius: 12px;
+    border: 1px solid white;
+    color: white;
+}
+.category-link{
+    margin: 60px 0 40px 60px;
+}
+.category-link a{
+    font-size: 60px;
+    font-weight: 500;
+    color: black;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+.category-link a:hover{
+    color: #2563eb;
+}
+.category-link .arrow{
+    font-size: 22px;
+    font-weight: 300;
+    transition: transform 0.2s ease;
+    color: black;
+}
+.category-link a:hover .arrow{
+    color: #2563eb;
+    transform: translateX(4px);
+}
